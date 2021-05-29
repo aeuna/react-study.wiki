@@ -7,7 +7,7 @@
 
 **2. Authentication에 들어가 원하는 인증 방식 연결** 
 
-
+![image](https://user-images.githubusercontent.com/39763880/120081664-aefae500-c0f9-11eb-9023-7bfb4582ff8f.png)
 
 **3. 패키지를 다운 받는다**
 
