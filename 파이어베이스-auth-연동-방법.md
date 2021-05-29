@@ -2,7 +2,7 @@
 ## 1.firebase의 firestore 세팅
 
 **1. 프로젝트 생성**
-
+![image](https://user-images.githubusercontent.com/39763880/120081605-7955fc00-c0f9-11eb-8f01-5fcd50757f57.png)
 
 
 **2. Authentication에 들어가 원하는 인증 방식 연결** 
