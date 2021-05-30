@@ -35,3 +35,5 @@ https://nomadcoders.co/react-fundamentals/lobby
 - Next.js  
 -> https://www.youtube.com/playlist?list=PLs_XsVQJKaBmR3_kRBhClZlym_bRdlirr
 
+- Next.js Data Fetching  
+-> https://nextjs.org/docs/basic-features/data-fetching
