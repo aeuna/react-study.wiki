@@ -7,7 +7,8 @@
 - 05.15 오후 8시 미팅 진행  
 - 05.16~05.21 모던 리액트 3장까지 공부  
 - 05.22~05.23 노마드 클론 코딩 공부  
-- 05.23 오후 8시 미팅 진행
+- 05.23 오후 8시 미팅 진행  
+- 05.28 오후 8시 미팅 진행
 
 # 스터디 규칙
 1. 위키에는 새로운 페이지 만들어서 markdown 형식으로 배운거 쓰고, 새 페이지 만들어서 관리 (날짜-토픽)
@@ -23,4 +24,5 @@ https://react.vlpt.us/
 -> ReactJS로 영화 웹서비스 만들기  
 https://nomadcoders.co/react-fundamentals/lobby
 
-
+- Next.js  
+-> https://www.youtube.com/playlist?list=PLs_XsVQJKaBmR3_kRBhClZlym_bRdlirr
