@@ -36,6 +36,30 @@ ex) 인스타, 페이스북 등에서 새로운 피드를 보기 위해 스크�
 = 처음 화면도 빠르게 뜨고, 나중에는 모양은 이미 조금씩 가져갔으니 필요한 데이터만 넘겨주면 된다.
 
 
+## SSR vs CSR 추가 정리  
+### - SSR  
+: 서버에서 렌더링을 작업하는 렌더링 방식.  
+  전통적인 웹 어플리케이션 렌더링 방식으로 사용자가 웹 페이지에 접근할 때,  
+  서버에 각각의 페이지에 대한 요청을 하며 서버에서 HTML 및 JavaScript 파일 등을 모두 다운로드해서 화면에 렌더링 하는 방식.  
+
+😎 SSR은 초기 로딩 속도가 빠르고 SEO에 유리하다.  
+
+😥 하지만, View를 변경할 때, 서버에 계속 요청해야 하므로 서버에 부담을 준다.  
+
+### - CSR  
+: 클라이언트 사이드 렌더링은 SPA로, 클라이언트 측에서 HTML을 반환한 후에,  
+  JavaScript가 동작하면서 데이터만을 주고받아 클라이언트에서 렌더링을 진행하는 것.  
+
+😎 초기 로딩 후, 서버에 재요청을 할 필요 없이 클라이언트 내에서 작업이 이뤄지므로 빠르다.
+
+😥 하지만, 서버에서 View를 렌더링 하지 않고, 여러 자원(Resource)들을 다운을 받고 난 후 렌더링 하는 방식이기에   
+초기 로딩 속도가 느리고, SEO에 대한 문제가 있다.
+
+
+**-> SSR과 CSR을 적절히 활용해야 한다.**  
+다양한 라이브러리를 통해 SSR과 CSR의 방식 모두 구성하는 방법이 존재한다.
+  
+
 # - React
 
 : 웹사이트를 SPA로 만드는 것을 편하게 해주는 JavaScript 라이브러리다.
@@ -127,6 +151,8 @@ master 브렌치 기준 (바꿀수도 있다) 으로 빌드하여 배포해준�
 ### - 참고 사이트
 
 [SPA, SSR (왜 Next.js를 사용하는가?)](https://velog.io/@jereint20/SPA-SSR-%EC%99%9C-Next.js%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%98%EB%8A%94%EA%B0%80)
+
+[SSR(Sever Side Rendering)과 CSR(Client Side Rendering)](https://ivorycode.tistory.com/entry/SSRSever-Side-Rendering%EA%B3%BC-CSRClient-Side-Rendering)
 
 [Next.js 제대로 알고 쓰자](https://medium.com/@msj9121/next-js-%EC%A0%9C%EB%8C%80%EB%A1%9C-%EC%95%8C%EA%B3%A0-%EC%93%B0%EC%9E%90-8727f76614c9)
 
