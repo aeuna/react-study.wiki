@@ -88,6 +88,15 @@ ex) 인스타, 페이스북 등에서 새로운 피드를 보기 위해 스크�
 - Express나 Node.js와 같은 http 서버와 함께 구현 가능
 - Babel, Webpack 설정 커스터마이징 가능
 
+## ServerSide Cycle
+1. Next Server가 GET 요청을 받는다.
+2. 요청에 맞는 Page를 찾는다.
+3. _app.js의 getInitialProps가 있다면 실행한다.
+4. Page Component의 getInitialProps가 있다면 실행한다. pageProps들을 받아온다.
+5. _document.js의 getInitialProps가 있다면 실행한다. pageProps들을 받아온다.
+6. 모든 props들을 구성하고, _app.js > page Component 순서로 rendering.
+7. 모든 Content를 구성하고 _document.js를 실행하여 html 형태로 출력한다.
+
 # - Node.js
 
 : 구글의 크롬 V8 자바스크립트 엔진을 기반으로한 비동기 IO 를 지원하는 고성능네트워크 서버다.
@@ -163,6 +172,8 @@ master 브렌치 기준 (바꿀수도 있다) 으로 빌드하여 배포해준�
 [Next.js 필요한 것만 빨리 배우기](https://velog.io/@jakeseo_me/Next.js-%EB%B9%A8%EB%A6%AC-%EB%B0%B0%EC%9A%B0%EA%B8%B0-y0jz9oebn0)
 
 [SSR 개념 이해와 Next.js로 실습까지 해보는 SSR 환경 구축하기](https://velog.io/@jeff0720/Next.js-%EA%B0%9C%EB%85%90-%EC%9D%B4%ED%95%B4-%EB%B6%80%ED%84%B0-%EC%8B%A4%EC%8A%B5%EA%B9%8C%EC%A7%80-%ED%95%B4%EB%B3%B4%EB%8A%94-SSR-%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95)
+
+[Next js 구동방식과 getInitialProps](https://velog.io/@cyranocoding/Next-js-%EA%B5%AC%EB%8F%99%EB%B0%A9%EC%8B%9D-%EA%B3%BC-getInitialProps)
 
 [Node.js, Express 개념정리하기](https://ithub.tistory.com/32)
 
